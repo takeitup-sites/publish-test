@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nechita-sites.github.io/publish-test/sitemap.xml
